@@ -19,3 +19,14 @@ gradle-app.setting
 .project
 # JDT-specific (Eclipse Java Development Tools)
 .classpath
+
+# Result build folder NetBeans Ant
+/build/
+/dist/
+/nbproject/private/
+
+# System file & log
+*.class
+*.log
+.DS_Store
+Thumbs.db
