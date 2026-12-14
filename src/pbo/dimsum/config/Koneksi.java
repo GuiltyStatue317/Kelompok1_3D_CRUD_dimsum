@@ -114,7 +114,7 @@ public class Koneksi {
                 return;
             }
 
-            InputStream is = Koneksi.class.getResourceAsStream("/database.sql");
+            InputStream is = Koneksi.class.getResourceAsStream("/resources/database.sql");
             if (is == null) {
                 System.err.println("File database.sql tidak ditemukan di folder resources.");
                 return;
